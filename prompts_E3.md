@@ -23,7 +23,7 @@
 
 > (Pedida como parte de la tarea) "Reimplementa las 30 métricas en Python sin usar el código de R y compáralas."
 
-**Lo que hizo la IA:** escribió `verificacion/verificar_E3.py` con pandas, scipy y statsmodels.
+**Lo que hizo la IA:** escribió `verificar_E3.py` con pandas, scipy y statsmodels.
 
 **Lo que verifiqué:**
 

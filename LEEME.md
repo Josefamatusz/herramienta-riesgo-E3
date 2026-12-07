@@ -72,9 +72,9 @@ Cada cifra del contrato se calcula en una línea que empieza con su nombre (por 
 ## Cómo la verifiqué
 
 1. **Contra mis entregas de los desafíos.** Corrí mis `desafio4.R`, `desafio5.R` y `desafio6.R` sobre la base del examen, con mi cartera, y comparé las 91 métricas completas: la diferencia relativa máxima fue 4·10⁻¹³.
-2. **Con una implementación independiente en Python** (`verificacion/verificar_E3.py`). Escribí las reglas de nuevo, con pandas, scipy y el Newey–West de statsmodels (`use_correction=False`). Las 30 métricas coinciden, con una diferencia relativa máxima de 6·10⁻¹⁰, con mi RUT y con otro (22870187-4).
+2. **Con una implementación independiente en Python** (`verificar_E3.py`). Escribí las reglas de nuevo, con pandas, scipy y el Newey–West de statsmodels (`use_correction=False`). Las 30 métricas coinciden, con una diferencia relativa máxima de 6·10⁻¹⁰, con mi RUT y con otro (22870187-4).
    ```
-   python verificacion/verificar_E3.py ../base_E3 21724656-3 py.csv salida/resultados_E3.csv
+   python verificar_E3.py ../base_E3 21724656-3 py.csv salida/resultados_E3.csv
    ```
 3. **Con `probar_mi_E3.R`.** Pasó las 15 pruebas con mi RUT y con otro.
 4. **Con todas las carteras.** La herramienta corre sin errores para los 60 RUT de `carteras_E3.csv`.
